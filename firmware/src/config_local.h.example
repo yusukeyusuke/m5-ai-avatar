@@ -1,0 +1,11 @@
+#pragma once
+
+// ─────────────────────────────────────────────
+//  ローカル設定のテンプレート
+//  このファイルを config_local.h にコピーして編集してください
+//  $ cp firmware/src/config_local.h.example firmware/src/config_local.h
+// ─────────────────────────────────────────────
+
+// WiFi設定
+#define WIFI_SSID     "your-ssid-here"
+#define WIFI_PASSWORD "your-password-here"
